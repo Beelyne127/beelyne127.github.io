@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content = "width=device-width, initial-scale=1.0" />
+        <title> Random &Team member generator</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <h1>Random &Team Member Generator</h1>
+        <img id="&TEAM-logo" alt="This is the &Team logo" src="images/&TEAM-logo.png" class="img" />
+        <p class= "intro">Hello! Welcome to the random &Team member generator! Hopefully this will help you learn more about the group and members!</p>
+    <hr>
+    <div class="info">
+        <p><strong>Official Greeting:</strong> “ONE TWO! We Link! Hello, we’re &TEAM!” 
+        <p><strong>Official Fandom Name:</strong> LUNÉ</p>
+        <p><strong>Official Debut:</strong> December 7th, 2022 with their first mini album, "First Howling: ME"</p>
+        <p><strong>Official Korean Debut:</strong> October 28th, 2025 with their mini album "Back to Life"</p>
+        <p><strong>Official SNS:</strong></p>
+        <div class="socials">
+            <p><strong>Website:</strong> <a href="https://andteam-official.jp">andteam-official.jp</a> / <a href="https://yxlabels.com">yxlabels.com</a></p>
+            <p><strong>Instagram:</strong> <a href="https://www.instagram.com/andteam_official/">@andteam_official</a></p>
+            <p><strong>X:</strong> <a href="https://x.com/andTEAMofficial">@andTEAMofficial</a> / <a href="https://x.com/andTEAM_members">@andTEAM_members</a> / (Company): <a href="https://x.com/YX_LABELS">@YX_LABELS</a></p>
+            <p><strong>TikTok:</strong> <a href="https://www.tiktok.com/@andteam_official">@andteam_official</a></p>
+            <p><strong>YouTube:</strong> <a href="https://www.youtube.com/andTEAM_official">&TEAM</a></p>
+        </div>
+        <p> &TEAM consists of the final 9 members of the audition program "&Audition -The Howling-". They are a boy group under <strong>YX LABELS</strong> and the members are <strong>EJ, Fuma, K, Nicholas, Yuma, Jo, Harua, Taki, and Maki.</strong></p>
+        </div>
+        <hr>
+        <p class="question question-box">Are you familiar with &Team already?</p>
+        <div class="question">
+            <button type="button" id="familiarYes" class="button"><strong>Yes</strong></button>
+            <button type="button" id="familiarNo" class="button"><strong>No</strong></button>
+        </div>
+        <p id="encouragingText" class="question"></p>
+        <hr>
+        <div id="info-options" hidden>
+        <p class="question question-box">Would you like to include member names and important info?</p>
+        <div class="question">
+        <button type="button" id="infoYes" class="button"><strong>Yes</strong></button>
+        <button type="button" id="infoNo" class="button"><strong>No</strong></button>
+        </div>
+        <p id="infoEncouragingText" class="question"></p>
+        <hr>
+        </div>
+        <p class="question question-box generator-prompt"><strong>Click</strong> the button below to generate your &Team member!</p>
+        <div id="member-result" class="question-box member-result-box">
+            <div class="member-image-container">
+                <p id="member-placeholder" class="question">Your member image will appear here.</p>
+                <img id="member-img" alt="Member image" class="member-img" hidden/>
+            </div>
+            <p id="memberNameLine" class="info question" hidden><strong id="memberName"></strong></p>
+            <div id="memberInfo" class="info" hidden></div>
+            <div class="question">
+                <button type="button" id="generate" class="button"><strong>Generate</strong></button>
+            </div>
+        </div>
+<script src="script.js"></script>
+<hr>
+<footer> - Brooklyne Wheaton - December 2026 - used <a href="https://kprofiles.com/and-team-members-profile/">Kprofiles</a> for sourses -</footer>
+    </body>
+</html>
